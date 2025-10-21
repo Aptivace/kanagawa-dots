@@ -24,7 +24,7 @@
     "separate-outputs": false,
   },
   "hyprland/language": {
-    "format": "<span color=\"#DCA561\"></span>  {}",
+    "format": "<span color=\"#a7c080\"></span>  {}",
     "format-en": "EN",
     "format-ru": "RU",
   },
@@ -47,11 +47,11 @@
     "modules": ["cpu", "memory"],
   },
   "cpu": {
-    "format": "<span color=\"#DCA561\"></span>  {usage}%",
+    "format": "<span color=\"#a7c080\"></span>  {usage}%",
     "tooltip": false,
   },
   "memory": {
-    "format": "<span color=\"#DCA561\"></span>  {percentage}%",
+    "format": "<span color=\"#a7c080\"></span>  {percentage}%",
   },
 
   // Audio info
@@ -60,7 +60,7 @@
     "modules": ["pulseaudio#output", "pulseaudio#input"],
   },
   "pulseaudio#output": {
-    "format": "<span color=\"#DCA561\">{icon}</span>  {volume}%",
+    "format": "<span color=\"#a7c080\">{icon}</span>  {volume}%",
     "format-muted": " ",
     "format-icons": {
       "headphone": "",
@@ -70,7 +70,7 @@
   },
   "pulseaudio#input": {
     "format": "{format_source}",
-    "format-source": "<span color=\"#DCA561\"></span> {volume}%",
+    "format-source": "<span color=\"#a7c080\"></span> {volume}%",
     "format-source-muted": " ",
     "tooltip-format": "Fifine K680",
     "on-click": "wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle",
@@ -99,9 +99,9 @@
     "icon-spacing": 8,
   },
   "network": {
-    "format-wifi": "<span color=\"#DCA561\"> </span>",
-    "format-ethernet": "<span color=\"#DCA561\"> </span>",
-    "format-disconnected": "<span color=\"#DCA561\">⚠</span>",
+    "format-wifi": "<span color=\"#a7c080\"> </span>",
+    "format-ethernet": "<span color=\"#a7c080\"> </span>",
+    "format-disconnected": "<span color=\"#a7c080\">⚠</span>",
     "tooltip": false,
   },
   "tray": {
